@@ -1,0 +1,55 @@
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+.idea/
+*.iml
+*.ipr
+*.iws
+target/
+*.class
+### *.jar ### для сборки в Jenkins нужно передеть эти файлы
+*.war
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### OS ###
+Thumbs.db
+
+### Maven / Gradle ###
+/target/
+/build/
+build/
+.gradle/
+### gradle/   ### для сборки в Jenkins нужно передеть эти файлы
+
+### Временные файлы редакторов ###
+*~
+
+### Локальные файлы ###
+*.zip
+*.docx
